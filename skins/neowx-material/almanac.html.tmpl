@@ -1,4 +1,5 @@
 #encoding UTF-8
+#import time
 #attr $page = 'almanac'
 #attr $subpage = 'almanac'
 ## +-------------------------------------------------------------------------+
@@ -36,7 +37,8 @@
                 <div class="row my-4 align-content-start">
 
                     <div class="col-12 mb-4 text-center">
-                        <h2 class="h2-responsive text-dark">$gettext("almanac")</h2>
+##                        <h2 class="h2-responsive text-dark">$gettext("almanac")</h2>
+						<h2 class="h2-responsive text-dark">$gettext("almanac") <span style="font-size: 70%; font-weight: 300;">($time.strftime("%d.%m.%Y %H:%M"))</span></h2>
                     </div>
 
                     #if $almanac.hasExtras
