@@ -1,4 +1,5 @@
 #encoding UTF-8
+#import time
 #attr $page = 'history'
 #attr $subpage = 'history'
 ## +-------------------------------------------------------------------------+
@@ -22,7 +23,7 @@
                 <div class="row my-4 align-content-start">
 
                     <div class="col-12 mb-4 text-center">
-                        <h2 class="h2-responsive text-dark">$gettext("weather_statistics")</h2>
+                        <h2 class="h2-responsive text-dark">$gettext("weather_statistics") <span style="font-size: 70%; font-weight: 300;">($time.strftime("%d.%m.%Y %H:%M"))</span></h2>
                     </div>
 
                     <div class="col-12 mb-3">
