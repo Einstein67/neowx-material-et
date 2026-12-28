@@ -1,4 +1,5 @@
 #encoding UTF-8
+#import time
 ## +-------------------------------------------------------------------------+
 ## |    telemetry.html.tmpl            Template file for "telemetry" page    |
 ## +-------------------------------------------------------------------------+
@@ -110,7 +111,7 @@
                 <div class="row my-4 align-content-start">
 
                     <div class="col-12 mb-4 text-center">
-                        <h2 class="h2-responsive text-dark">$gettext("telemetry")</h2>
+                        <h2 class="h2-responsive text-dark">$gettext("telemetry") <span style="font-size: 70%; font-weight: 300;">($time.strftime("%d.%m.%Y %H:%M"))</span></h2>
                     </div>
 
                     #set $tele_layout = $panelLayout(page=$page, subpage=$subpage)
